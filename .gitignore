@@ -1,0 +1,10 @@
+# never commit secrets — saved OAuth tokens live in the runtime config dirs,
+# but guard against accidents if anyone runs the tool from inside the repo.
+*.keychain-credentials.json
+.keychain-credentials.json
+
+# bootstrap leaves these when replacing a non-git install
+*.backup.*
+
+# macOS
+.DS_Store
